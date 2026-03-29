@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Sharad Dhole
 
-<!--
-**sharaddhole-dotnet-dev/sharaddhole-dotnet-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack .NET Developer  
+🚀 Currently learning Angular  
+🔧 Tech Stack: .NET | MVC | Core | JQuery | Angular | SQL | JavaScript | Web API | Apache Cordova | AngularJS
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Sakhiya Skin Clinic ERP  
+- Kalory ERP  
+- Tapi Fruits ERP
+- Baba Water
+- Hybrid Android Applications  
+
+---
+
+## 🌐 Connect with me
+- LinkedIn: https://linkedin.com/in/sharaddhole27 
+
+---
+
+## 💡 About Me
+- Passionate about building real-world applications  
+- Focused on clean code & scalable systems  
+- Always learning new technologies  
