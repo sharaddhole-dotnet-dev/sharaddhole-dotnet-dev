@@ -2,7 +2,7 @@
 
 💻 Full Stack .NET Developer  
 🚀 Currently learning Angular  
-🔧 Tech Stack: .NET | MVC | Core | JQuery | Angular | SQL | JavaScript | Web API | Apache Cordova | AngularJS
+🔧 Tech Stack: C# | .NET | MVC | Core | Web API | JQuery | Angular | SQL | JavaScript | Apache Cordova | AngularJS | HTML | CSS | Bootstrap | ADO.NET | JQuery Mobile | SignalR | Performance Optimization
 
 ---
 
